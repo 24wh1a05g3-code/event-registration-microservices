@@ -7,6 +7,6 @@ public class EventController {
 @GetMapping("/event")
 public Event getEvent() {
 
-    return new Event("Python Workshop");
+    return new Event(" Advanced Python Workshop");
 }
 }
